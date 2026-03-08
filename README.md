@@ -1,2 +1,2 @@
-# Protein-Protein-Interaction-Binding-Affinity-Predictor
-Predict the change in binding free energy (ΔΔG) caused by mutations to a protein–protein complex, by encoding partner sequences with ESM-2 embeddings, concatenating partner embeddings (and other features), and feeding them into an MLP regressor. Compare to classical baselines and structure-aware baselines.
+# Protein Sidechain predictor from Cα backbone
+This project generates protein side-chain conformations from a Cα backbone representation. Given only the backbone coordinates, the model reconstructs full atomic side chains, producing structurally consistent protein models useful for structure prediction and protein engineering tasks.
